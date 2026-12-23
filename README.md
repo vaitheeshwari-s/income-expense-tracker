@@ -61,3 +61,17 @@ Add screenshots of:
 6. Mobile responsive view.
 7. Monthly budget progress and warning.
 8. Backup and restore controls.
+
+## 📸 Project Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Transactions
+![Transactions](screenshots/transactions.png)
+
+### Monthly Budget
+![Monthly Budget](screenshots/budget.png)
+
+### Dark Mode
+![Dark Mode](screenshots/dark-mode.png)
