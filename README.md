@@ -75,3 +75,18 @@ Add screenshots of:
 
 ### Dark Mode
 ![Dark Mode](screenshots/dark-mode.png)
+
+
+## 📸 Project Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Transactions
+![Transactions](screenshots/transactions.png)
+
+### Monthly Budget
+![Monthly Budget](screenshots/budget.png)
+
+### Dark Mode
+![Dark Mode](screenshots/dark-mode.png)
